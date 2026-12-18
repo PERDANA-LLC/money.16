@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Go from $10,000 to $1M in just 3 years</title>
+<style>
+:root{--bg:#f7f5f0;--card:#fff;--ink:#1d2433;--muted:#5d6577;--line:#e4e0d6;--accent:#0f7b5f;--accent-soft:#e3f3ee;--mark:#fff1a8}
+[data-theme=dark]{--bg:#12151c;--card:#1a1f29;--ink:#e7e9ee;--muted:#9aa3b5;--line:#2a3140;--accent:#4fd1a5;--accent-soft:#1d3a33;--mark:#5c4f12}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.65 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Georgia,serif;transition:background .2s,color .2s}
+#progress{position:fixed;top:0;left:0;height:3px;background:var(--accent);width:0;z-index:20}
+header{padding:56px 24px 28px;max-width:1180px;margin:0 auto}
+.kicker{font:600 13px/1 system-ui,sans-serif;letter-spacing:.12em;text-transform:uppercase;color:var(--accent)}
+h1{font-size:clamp(28px,4vw,44px);line-height:1.15;margin:12px 0 16px;letter-spacing:-.01em}
+.meta{display:flex;flex-wrap:wrap;gap:8px;align-items:center;font:14px system-ui,sans-serif;color:var(--muted)}
+.tag{background:var(--accent-soft);color:var(--accent);padding:3px 10px;border-radius:999px;font-weight:600}
+.meta a{color:var(--accent)}
+.toolbar{position:sticky;top:0;z-index:10;background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+.toolbar .in{max-width:1180px;margin:0 auto;padding:10px 24px;display:flex;gap:10px;align-items:center}
+.toolbar input{flex:1;font:15px system-ui,sans-serif;padding:9px 14px;border-radius:10px;border:1px solid var(--line);background:var(--card);color:var(--ink)}
+.toolbar button{font:600 14px system-ui,sans-serif;padding:9px 14px;border-radius:10px;border:1px solid var(--line);background:var(--card);color:var(--ink);cursor:pointer}
+#count{font:13px system-ui,sans-serif;color:var(--muted);white-space:nowrap}
+.wrap{max-width:1180px;margin:0 auto;padding:28px 24px 80px;display:grid;grid-template-columns:260px 1fr;gap:40px}
+nav{position:sticky;top:76px;align-self:start;max-height:calc(100vh - 100px);overflow:auto;font:14px/1.4 system-ui,sans-serif}
+nav h4{margin:0 0 10px;font-size:12px;letter-spacing:.1em;text-transform:uppercase;color:var(--muted)}
+nav a{display:block;padding:6px 10px;border-left:2px solid var(--line);color:var(--muted);text-decoration:none}
+nav a.active,nav a:hover{border-color:var(--accent);color:var(--ink);background:var(--accent-soft)}
+article{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:8px 40px 32px;min-width:0}
+article h2{font-size:24px;margin:36px 0 12px;padding-top:8px;scroll-margin-top:80px}
+article h2 a{font-size:12px;font-family:system-ui,sans-serif;font-weight:500}
+article ul{padding-left:0;list-style:none}
+article li{position:relative;padding:10px 0 10px 26px;border-bottom:1px dashed var(--line)}
+article li:last-child{border-bottom:0}
+article li::before{content:"";position:absolute;left:6px;top:20px;width:7px;height:7px;border-radius:50%;background:var(--accent)}
+article a{color:var(--accent);text-decoration:none}
+article a:hover{text-decoration:underline}
+article li a{font:12px system-ui,sans-serif;background:var(--accent-soft);padding:1px 7px;border-radius:6px;white-space:nowrap}
+mark{background:var(--mark);color:inherit;border-radius:3px}
+.hide{display:none!important}
+#top{position:fixed;right:20px;bottom:20px;width:44px;height:44px;border-radius:50%;border:0;background:var(--accent);color:#fff;font-size:20px;cursor:pointer;opacity:0;pointer-events:none;transition:opacity .2s}
+#top.show{opacity:1;pointer-events:auto}
+footer{text-align:center;font:13px system-ui,sans-serif;color:var(--muted);padding:0 24px 40px}
+@media (max-width:860px){.wrap{grid-template-columns:1fr}nav{position:static;max-height:none}article{padding:4px 20px 24px}}
+@media print{.toolbar,nav,#top,#progress{display:none}.wrap{display:block}article{border:0}}
+</style>
+</head>
+<body>
+<div id="progress"></div>
+<header>
+  <div class="kicker">Money notes · No. 16</div>
+  <h1>Go from $10,000 to $1M in just 3 years</h1>
+  <div class="meta"><span class="tag">Business/Finance</span><span>Summary notes</span><a id="srclink" href="https://www.youtube.com/watch?v=TN5aKByr3Rs" target="_blank" rel="noopener">Watch the source video ↗</a></div>
+</header>
+<div class="toolbar"><div class="in">
+  <input id="q" type="search" placeholder="Search these notes…" aria-label="Search notes">
+  <span id="count"></span>
+  <button id="theme" type="button" aria-label="Toggle dark mode">◐</button>
+</div></div>
+<div class="wrap">
+  <nav id="toc"><h4>Contents</h4></nav>
+  <article id="content">
+<h2>Introduction <a target="_blank" rel="noopener" href="https://www.youtube.com/watch?v=TN5aKByr3Rs&amp;t=10s">(00:00:10)</a></h2>
+<ul>
+<li>The video outlines a strategy to grow $10,000 into $1 million within three years. <a target="_blank" rel="noopener" href="https://www.youtube.com/watch?v=TN5aKByr3Rs&amp;t=10s">(00:00:10)</a></li>
+<li>Emphasis is placed on disciplined investing and leveraging compound interest. <a target="_blank" rel="noopener" href="https://www.youtube.com/watch?v=TN5aKByr3Rs&amp;t=42s">(00:00:42)</a></li>
+</ul>
+<h2>Step 1: Initial Investment <a target="_blank" rel="noopener" href="https://www.youtube.com/watch?v=TN5aKByr3Rs&amp;t=126s">(00:02:06)</a></h2>
+<ul>
+<li>Start with an initial investment of $10,000 in a diversified portfolio. <a target="_blank" rel="noopener" href="https://www.youtube.com/watch?v=TN5aKByr3Rs&amp;t=126s">(00:02:06)</a></li>
+<li>Focus on high-growth sectors such as technology and renewable energy. <a target="_blank" rel="noopener" href="https://www.youtube.com/watch?v=TN5aKByr3Rs&amp;t=150s">(00:02:30)</a></li>
+</ul>
+<h2>Step 2: Monthly Contributions <a target="_blank" rel="noopener" href="https://www.youtube.com/watch?v=TN5aKByr3Rs&amp;t=255s">(00:04:15)</a></h2>
+<ul>
+<li>Contribute an additional $2,000 monthly to the investment portfolio. <a target="_blank" rel="noopener" href="https://www.youtube.com/watch?v=TN5aKByr3Rs&amp;t=255s">(00:04:15)</a></li>
+<li>Automate contributions to ensure consistency and discipline. <a target="_blank" rel="noopener" href="https://www.youtube.com/watch?v=TN5aKByr3Rs&amp;t=285s">(00:04:45)</a></li>
+</ul>
+<h2>Step 3: Portfolio Management <a target="_blank" rel="noopener" href="https://www.youtube.com/watch?v=TN5aKByr3Rs&amp;t=380s">(00:06:20)</a></h2>
+<ul>
+<li>Regularly review and adjust the portfolio to optimize returns. <a target="_blank" rel="noopener" href="https://www.youtube.com/watch?v=TN5aKByr3Rs&amp;t=380s">(00:06:20)</a></li>
+<li>Rebalance investments to maintain desired asset allocation. <a target="_blank" rel="noopener" href="https://www.youtube.com/watch?v=TN5aKByr3Rs&amp;t=410s">(00:06:50)</a></li>
+</ul>
+<h2>Step 4: Risk Management <a target="_blank" rel="noopener" href="https://www.youtube.com/watch?v=TN5aKByr3Rs&amp;t=510s">(00:08:30)</a></h2>
+<ul>
+<li>Implement risk management strategies to protect against market volatility. <a target="_blank" rel="noopener" href="https://www.youtube.com/watch?v=TN5aKByr3Rs&amp;t=510s">(00:08:30)</a></li>
+<li>Diversify investments to minimize potential losses. <a target="_blank" rel="noopener" href="https://www.youtube.com/watch?v=TN5aKByr3Rs&amp;t=540s">(00:09:00)</a></li>
+</ul>
+<h2>Conclusion <a target="_blank" rel="noopener" href="https://www.youtube.com/watch?v=TN5aKByr3Rs&amp;t=615s">(00:10:15)</a></h2>
+<ul>
+<li>Achieving $1 million requires commitment, strategic planning, and patience. <a target="_blank" rel="noopener" href="https://www.youtube.com/watch?v=TN5aKByr3Rs&amp;t=615s">(00:10:15)</a></li>
+<li>The outlined approach leverages disciplined investing and consistent contributions. <a target="_blank" rel="noopener" href="https://www.youtube.com/watch?v=TN5aKByr3Rs&amp;t=645s">(00:10:45)</a></li>
+</ul>
+<h2>Simple = Genius <a target="_blank" rel="noopener" href="https://www.youtube.com/watch?v=TN5aKByr3Rs&amp;t=0s">(00:00:00)</a></h2>
+<ul>
+<li>Focus on understanding a few things deeply rather than many things superficially. <a target="_blank" rel="noopener" href="https://www.youtube.com/watch?v=TN5aKByr3Rs&amp;t=0s">(00:00:00)</a></li>
+<li>Use Berkshire Hathaway as a default investment, treating it like an index fund. <a target="_blank" rel="noopener" href="https://www.youtube.com/watch?v=TN5aKByr3Rs&amp;t=117s">(00:01:57)</a></li>
+<li>Look for investment opportunities that seem too good to be true, as they often indicate potential. <a target="_blank" rel="noopener" href="https://www.youtube.com/watch?v=TN5aKByr3Rs&amp;t=214s">(00:03:34)</a></li>
+</ul>
+<h2>Investment Strategy and Examples <a target="_blank" rel="noopener" href="https://www.youtube.com/watch?v=TN5aKByr3Rs&amp;t=256s">(00:04:16)</a></h2>
+<ul>
+<li>An example of a successful investment was in Frontline Ltd., a shipping company, where the stock was undervalued due to market conditions. <a target="_blank" rel="noopener" href="https://www.youtube.com/watch?v=TN5aKByr3Rs&amp;t=256s">(00:04:16)</a></li>
+<li>The investment in Frontline tripled in value in a short period, but further gains were missed due to lack of second-order thinking. <a target="_blank" rel="noopener" href="https://www.youtube.com/watch?v=TN5aKByr3Rs&amp;t=517s">(00:08:37)</a></li>
+<li>Great investment ideas are rare, and patience is required to find them. <a target="_blank" rel="noopener" href="https://www.youtube.com/watch?v=TN5aKByr3Rs&amp;t=760s">(00:12:40)</a></li>
+</ul>
+<h2>Finding Opportunities <a target="_blank" rel="noopener" href="https://www.youtube.com/watch?v=TN5aKByr3Rs&amp;t=851s">(00:14:11)</a></h2>
+<ul>
+<li>Warren Buffett's method involved reading extensively to find anomalies in financial data. <a target="_blank" rel="noopener" href="https://www.youtube.com/watch?v=TN5aKByr3Rs&amp;t=963s">(00:16:03)</a></li>
+<li>Value Investors Club is a modern resource for finding investment ideas, offering curated insights from experienced investors. <a target="_blank" rel="noopener" href="https://www.youtube.com/watch?v=TN5aKByr3Rs&amp;t=1164s">(00:19:24)</a></li>
+<li>Simplicity in investment analysis is crucial; if a thesis cannot be explained simply, it should be reconsidered. <a target="_blank" rel="noopener" href="https://www.youtube.com/watch?v=TN5aKByr3Rs&amp;t=1640s">(00:27:20)</a></li>
+</ul>
+<h2>Never over-leverage <a target="_blank" rel="noopener" href="https://www.youtube.com/watch?v=TN5aKByr3Rs&amp;t=1690s">(00:28:10)</a></h2>
+<ul>
+<li>Not over-leveraging is crucial, as seen in the story of Rick Guerin, who was forced to sell his Berkshire Hathaway shares at a low price due to margin calls <a target="_blank" rel="noopener" href="https://www.youtube.com/watch?v=TN5aKByr3Rs&amp;t=1690s">(00:28:10)</a></li>
+<li>Using no leverage is key to getting rich over a lifetime, according to Warren Buffett <a target="_blank" rel="noopener" href="https://www.youtube.com/watch?v=TN5aKByr3Rs&amp;t=1806s">(00:30:06)</a></li>
+<li>Spending less than you earn and being a slightly above-average investor can also contribute to long-term wealth <a target="_blank" rel="noopener" href="https://www.youtube.com/watch?v=TN5aKByr3Rs&amp;t=1806s">(00:30:06)</a></li>
+</ul>
+<h2>Risk vs uncertainty <a target="_blank" rel="noopener" href="https://www.youtube.com/watch?v=TN5aKByr3Rs&amp;t=1820s">(00:30:20)</a></h2>
+<ul>
+<li>Wall Street often confuses risk and uncertainty, which can create opportunities for investors <a target="_blank" rel="noopener" href="https://www.youtube.com/watch?v=TN5aKByr3Rs&amp;t=1820s">(00:30:20)</a></li>
+<li>Companies with low risk and high uncertainty can offer high rewards <a target="_blank" rel="noopener" href="https://www.youtube.com/watch?v=TN5aKByr3Rs&amp;t=1898s">(00:31:38)</a></li>
+<li>Examples of such companies include those with high uncertainty but stable cash flows <a target="_blank" rel="noopener" href="https://www.youtube.com/watch?v=TN5aKByr3Rs&amp;t=1918s">(00:31:58)</a></li>
+</ul>
+<h2>Too hard pile <a target="_blank" rel="noopener" href="https://www.youtube.com/watch?v=TN5aKByr3Rs&amp;t=1975s">(00:32:55)</a></h2>
+<ul>
+<li>The "too hard pile" refers to a box on Warren Buffett's desk where he puts investment ideas that are too complex to understand <a target="_blank" rel="noopener" href="https://www.youtube.com/watch?v=TN5aKByr3Rs&amp;t=1975s">(00:32:55)</a></li>
+<li>Most companies should be put in this box, as it's impossible to understand all 50,000 stocks in the world <a target="_blank" rel="noopener" href="https://www.youtube.com/watch?v=TN5aKByr3Rs&amp;t=2030s">(00:33:50)</a></li>
+<li>Humility is essential in investing, recognizing that most things cannot be figured out <a target="_blank" rel="noopener" href="https://www.youtube.com/watch?v=TN5aKByr3Rs&amp;t=2049s">(00:34:09)</a></li>
+</ul>
+<h2>Be 1 inch wide, 1 mile deep <a target="_blank" rel="noopener" href="https://www.youtube.com/watch?v=TN5aKByr3Rs&amp;t=2068s">(00:34:28)</a></h2>
+<ul>
+<li>It's better to have a narrow circle of competence and be deeply knowledgeable about a few things rather than trying to understand many things <a target="_blank" rel="noopener" href="https://www.youtube.com/watch?v=TN5aKByr3Rs&amp;t=2068s">(00:34:28)</a></li>
+<li>Examples of successful investors who have taken this approach include John Ariga, who only invested in real estate near the Stanford campus <a target="_blank" rel="noopener" href="https://www.youtube.com/watch?v=TN5aKByr3Rs&amp;t=2103s">(00:35:03)</a></li>
+<li>This approach allows investors to take advantage of opportunities during downturns and build long-term wealth <a target="_blank" rel="noopener" href="https://www.youtube.com/watch?v=TN5aKByr3Rs&amp;t=2161s">(00:36:01)</a></li>
+</ul>
+<h2>Learn from losers <a target="_blank" rel="noopener" href="https://www.youtube.com/watch?v=TN5aKByr3Rs&amp;t=2298s">(00:38:18)</a></h2>
+<ul>
+<li>Sam Walton spent a significant amount of time in competitor stores to learn from them, and believed that even unsuccessful businesses can have elements worth learning from <a target="_blank" rel="noopener" href="https://www.youtube.com/watch?v=TN5aKByr3Rs&amp;t=2298s">(00:38:18)</a></li>
+<li>Walton's approach was to identify and adopt the successful aspects of other companies, which contributed to Walmart's growth, and he admitted to taking ideas from Sears and Kmart <a target="_blank" rel="noopener" href="https://www.youtube.com/watch?v=TN5aKByr3Rs&amp;t=2409s">(00:40:09)</a></li>
+<li>The founder of Price Club, Soul Price, had a major influence on Sam Walton and Jim Sinegal, the founder of Costco, and his ideas also impacted Amazon <a target="_blank" rel="noopener" href="https://www.youtube.com/watch?v=TN5aKByr3Rs&amp;t=2486s">(00:41:26)</a></li>
+</ul>
+<h2>A case for napping <a target="_blank" rel="noopener" href="https://www.youtube.com/watch?v=TN5aKByr3Rs&amp;t=2612s">(00:43:32)</a></h2>
+<ul>
+<li>The importance of napping is discussed, with the idea that taking breaks can help increase productivity and improve focus, allowing for more effective work <a target="_blank" rel="noopener" href="https://www.youtube.com/watch?v=TN5aKByr3Rs&amp;t=2630s">(00:43:50)</a></li>
+<li>Jeff Bezos is mentioned as making important decisions in the morning when his energy levels are highest, and the value of having a clear calendar and not over-scheduling is highlighted <a target="_blank" rel="noopener" href="https://www.youtube.com/watch?v=TN5aKByr3Rs&amp;t=2703s">(00:45:03)</a></li>
+<li>The concept of improving mental models and taking the time to understand businesses and make strategic decisions is emphasized, with the goal of making a limited number of high-quality investments per year <a target="_blank" rel="noopener" href="https://www.youtube.com/watch?v=TN5aKByr3Rs&amp;t=2758s">(00:45:58)</a></li>
+</ul>
+<h2>Having an owner’s manual <a target="_blank" rel="noopener" href="https://www.youtube.com/watch?v=TN5aKByr3Rs&amp;t=2883s">(00:48:03)</a></h2>
+<ul>
+<li>Everyone should have their owner's manual to understand their traits, likes, and dislikes, which are hardcoded from birth to the age of five <a target="_blank" rel="noopener" href="https://www.youtube.com/watch?v=TN5aKByr3Rs&amp;t=2883s">(00:48:03)</a></li>
+<li>Traits cannot be changed, but behaviors can be modified, and many people try to adapt by mirroring what the world considers acceptable <a target="_blank" rel="noopener" href="https://www.youtube.com/watch?v=TN5aKByr3Rs&amp;t=2920s">(00:48:40)</a></li>
+<li>Understanding one's owner's manual can help individuals identify their strengths and passions, and make informed decisions about their careers and lives <a target="_blank" rel="noopener" href="https://www.youtube.com/watch?v=TN5aKByr3Rs&amp;t=3000s">(00:50:00)</a></li>
+</ul>
+<h2>Understanding Personal Traits <a target="_blank" rel="noopener" href="https://www.youtube.com/watch?v=TN5aKByr3Rs&amp;t=3019s">(00:50:19)</a></h2>
+<ul>
+<li>High horsepower and intelligence can be advantageous, but it's also important to understand what type of activities and games one enjoys and excels at <a target="_blank" rel="noopener" href="https://www.youtube.com/watch?v=TN5aKByr3Rs&amp;t=3019s">(00:50:19)</a></li>
+<li>Some people are suited for single-player games where they have an edge, and they will perform exceptionally well in those situations <a target="_blank" rel="noopener" href="https://www.youtube.com/watch?v=TN5aKByr3Rs&amp;t=3072s">(00:51:12)</a>
+-Examples of single-player games include blackjack, bridge, and investing, which require mathematical skills and strategy <a target="_blank" rel="noopener" href="https://www.youtube.com/watch?v=TN5aKByr3Rs&amp;t=3095s">(00:51:35)</a></li>
+</ul>
+<h2>Dying with zero <a target="_blank" rel="noopener" href="https://www.youtube.com/watch?v=TN5aKByr3Rs&amp;t=3184s">(00:53:04)</a></h2>
+<ul>
+<li>A model was developed to provide free coaching for poor children in India to pass the IIT entrance exam, significantly improving their economic prospects. <a target="_blank" rel="noopener" href="https://www.youtube.com/watch?v=TN5aKByr3Rs&amp;t=3245s">(00:54:05)</a></li>
+<li>The model demonstrated a high return on investment by transforming families' financial situations with minimal initial costs. <a target="_blank" rel="noopener" href="https://www.youtube.com/watch?v=TN5aKByr3Rs&amp;t=3332s">(00:55:32)</a></li>
+<li>The goal is to have $10,000 left one day before death, emphasizing the importance of giving away wealth effectively rather than leaving large inheritances. <a target="_blank" rel="noopener" href="https://www.youtube.com/watch?v=TN5aKByr3Rs&amp;t=3454s">(00:57:34)</a></li>
+</ul>
+<h2>Blackjack System <a target="_blank" rel="noopener" href="https://www.youtube.com/watch?v=TN5aKByr3Rs&amp;t=3611s">(01:00:11)</a></h2>
+<ul>
+<li>A system was developed to exploit streaks in blackjack, minimizing losses and maximizing gains, leading to a lifetime ban from a casino. <a target="_blank" rel="noopener" href="https://www.youtube.com/watch?v=TN5aKByr3Rs&amp;t=3765s">(01:02:45)</a></li>
+<li>The system involved placing high bets at the start of a new shoe, confusing casino staff who were accustomed to card counting strategies. <a target="_blank" rel="noopener" href="https://www.youtube.com/watch?v=TN5aKByr3Rs&amp;t=3820s">(01:03:40)</a></li>
+<li>The strategy resulted in significant winnings, leading to a ban from playing blackjack at the casino. <a target="_blank" rel="noopener" href="https://www.youtube.com/watch?v=TN5aKByr3Rs&amp;t=3931s">(01:05:31)</a></li>
+</ul>
+<h2>India’s Greatest Investor <a target="_blank" rel="noopener" href="https://www.youtube.com/watch?v=TN5aKByr3Rs&amp;t=4185s">(01:09:45)</a></h2>
+<ul>
+<li>Rakkesh Junjunwala, a renowned Indian investor, was known for his dual approach of active trading and holding long-term stocks like Titan Industries, which capitalized on the trust deficit in India's jewelry market. [01:09:45]</li>
+<li>Junjunwala started with $10,000 borrowed money and achieved a compound annual growth rate of over 40% for several decades. [01:11:21]</li>
+<li>He was a trained CPA and ventured into the airline industry by setting up a clone of Indigo, demonstrating his potential as both an investor and operator. [01:11:41]</li>
+</ul>
+<h2>Importance of Starting Early <a target="_blank" rel="noopener" href="https://www.youtube.com/watch?v=TN5aKByr3Rs&amp;t=4394s">(01:13:14)</a></h2>
+<ul>
+<li>Starting to invest early, even with small amounts, is crucial due to the power of compounding over a long period, such as a 90-year runway. [01:13:14]</li>
+<li>The example of contributing to a Roth IRA from a young age, even for children, highlights the benefits of early investment. [01:13:36]</li>
+<li>A 10% return over a long period can lead to significant wealth accumulation, emphasizing the importance of starting early and having a long investment horizon. [01:14:53]</li>
+</ul>
+<h2>Investment Strategy and Macro Factors <a target="_blank" rel="noopener" href="https://www.youtube.com/watch?v=TN5aKByr3Rs&amp;t=4531s">(01:15:31)</a></h2>
+<ul>
+<li>Focusing on simple, understandable investments is preferred over trying to predict macroeconomic factors, which are complex and difficult to act upon. [01:15:31]</li>
+<li>Understanding transformational technologies like AI is not necessary for successful investing; sticking to one's strengths is more important. [01:16:07]</li>
+<li>Successful investing does not require understanding every new trend, as demonstrated by investors like Warren Buffett. [01:16:25]</li>
+</ul>
+<h2>Sources</h2>
+<ul>
+<li><a target="_blank" rel="noopener" href="https://www.youtube.com/watch?v=TN5aKByr3Rs">website</a></li>
+</ul>
+  </article>
+</div>
+<footer>Summary notes of the linked video, kept for personal study. Not financial advice.</footer>
+<button id="top" aria-label="Back to top">↑</button>
+<script>
+(function(){
+  var root=document.documentElement, art=document.getElementById('content');
+  var saved=localStorage.getItem('money-theme');
+  if(saved)root.dataset.theme=saved;else if(matchMedia('(prefers-color-scheme: dark)').matches)root.dataset.theme='dark';
+  document.getElementById('theme').onclick=function(){root.dataset.theme=root.dataset.theme==='dark'?'light':'dark';localStorage.setItem('money-theme',root.dataset.theme)};
+  var src=document.getElementById('srclink');if(!src.getAttribute('href'))src.remove();
+  // Drop the trailing "Sources" heading block from the article body into the header link
+  var hs=[].slice.call(art.querySelectorAll('h2')), toc=document.getElementById('toc');
+  hs.forEach(function(h,i){
+    h.id='s'+(i+1);
+    var label=h.cloneNode(true);[].forEach.call(label.querySelectorAll('a'),function(a){a.remove()});
+    var a=document.createElement('a');a.href='#'+h.id;a.textContent=label.textContent.trim();toc.appendChild(a);
+  });
+  if(hs.length<2)toc.classList.add('hide');
+  if(hs.length<2)document.querySelector('.wrap').style.gridTemplateColumns='1fr';
+  var links=[].slice.call(toc.querySelectorAll('a'));
+  var items=[].slice.call(art.querySelectorAll('li'));
+  items.forEach(function(li){li.dataset.html=li.innerHTML});
+  var q=document.getElementById('q'),count=document.getElementById('count');
+  function esc(s){return s.replace(/[.*+?^${}()|[\]\\]/g,'\\$&')}
+  q.oninput=function(){
+    var v=q.value.trim(),n=0,re=v?new RegExp('('+esc(v)+')','gi'):null;
+    items.forEach(function(li){
+      li.innerHTML=li.dataset.html;
+      if(!re){li.classList.remove('hide');return}
+      var hit=li.textContent.toLowerCase().indexOf(v.toLowerCase())>-1;
+      li.classList.toggle('hide',!hit);
+      if(hit){n++;var w=document.createTreeWalker(li,NodeFilter.SHOW_TEXT),nodes=[];while(w.nextNode())if(!w.currentNode.parentNode.closest('a'))nodes.push(w.currentNode);
+        nodes.forEach(function(t){if(!re.test(t.nodeValue))return;re.lastIndex=0;var s=document.createElement('span');s.innerHTML=t.nodeValue.replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(re,'<mark>$1</mark>');t.replaceWith(s)})}
+    });
+    hs.forEach(function(h){var el=h.nextElementSibling,any=false;while(el&&el.tagName!=='H2'){if(el.tagName==='UL'&&el.querySelector('li:not(.hide)'))any=true;if(el.tagName!=='UL'&&el.tagName!=='H2')any=any||!re;el=el.nextElementSibling}h.classList.toggle('hide',!!re&&!any)});
+    count.textContent=re?n+' match'+(n===1?'':'es'):'';
+  };
+  var bar=document.getElementById('progress'),top=document.getElementById('top');
+  top.onclick=function(){scrollTo(0,0)};
+  function onScroll(){
+    var h=document.body.scrollHeight-innerHeight;bar.style.width=(h>0?scrollY/h*100:0)+'%';
+    top.classList.toggle('show',scrollY>600);
+    var cur=null;hs.forEach(function(x){if(x.getBoundingClientRect().top<120)cur=x.id});
+    links.forEach(function(a){a.classList.toggle('active',a.getAttribute('href')==='#'+cur)});
+  }
+  addEventListener('scroll',onScroll,{passive:true});onScroll();
+})();
+</script>
+</body>
+</html>
